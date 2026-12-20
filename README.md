@@ -40,6 +40,12 @@ Gli installer sono privi di firma digitale. Puoi verificare i file con le [impro
 ## Domande frequenti
 
 <details>
+<summary><b>Windows segnala “Error opening file for writing” su <code>_ctypes.pyd</code>. Cosa faccio?</b></summary>
+
+Premi **Abort** nel vecchio installer, chiudi Streaming Bloom e scarica di nuovo [l’installer Windows](https://github.com/danielgrossi007-cpu/Streaming-Bloom/releases/latest/download/Streaming-Bloom-Windows-x64.exe). Dalla versione 1.0.1 il setup controlla se il processo del catalogo sta usando i file e lo chiude prima della copia. Puoi reinstallare sopra la versione precedente. Se Windows segnala ancora il file occupato, riavvia il PC e riprova. Evita **Ignore** perché può lasciare incompleta l’installazione.
+</details>
+
+<details>
 <summary><b>Devo aggiornare il catalogo a mano?</b></summary>
 
 Con una sessione utente attiva e Internet, il processo in background controlla il catalogo ogni 15 minuti anche ad app chiusa. Il calendario viene ricontrollato ogni 12 ore e l’indice degli episodi anime ogni settimana. Le novità possono comparire più tardi se una fonte è temporaneamente irraggiungibile.
